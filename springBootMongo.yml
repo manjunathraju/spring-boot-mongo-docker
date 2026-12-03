@@ -60,7 +60,7 @@ spec:
     spec:
       containers:
       - name: springappcontainer
-        image: manjunathraju05/spring-boot-mongo
+        image: mithuntechnologies/springboot-mongo-application:1
         ports:
         - containerPort: 8080
         env:
@@ -87,7 +87,7 @@ spec:
   ports:
   - port: 80
     targetPort: 8080
-  type: NodePort
+  type: LoadBalancer
 ---
 # Mongo db pod with volumes(HostPath)
 apiVersion: apps/v1
